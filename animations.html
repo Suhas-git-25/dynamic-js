@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Showcase - Dynamic JS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Dynamic JS</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="counter.html" class="nav-link">Counter</a></li>
+                <li><a href="todo.html" class="nav-link">Todo List</a></li>
+                <li><a href="animations.html" class="nav-link active">Animations</a></li>
+                <li><a href="clock.html" class="nav-link">Clock</a></li>
+                <li><a href="games.html" class="nav-link">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 class="animated-title">Animation Showcase</h1>
+            <p class="subtitle">Watch Dynamic Elements in Motion</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Moving Shapes -->
+            <section class="card">
+                <h2>Moving Shapes</h2>
+                <div class="shapes-container">
+                    <div class="moving-shape shape-1"></div>
+                    <div class="moving-shape shape-2"></div>
+                    <div class="moving-shape shape-3"></div>
+                    <div class="moving-shape shape-4"></div>
+                </div>
+                <button id="toggle-shapes" class="btn btn-primary" style="margin-top: 15px;">Toggle Animation</button>
+            </section>
+
+            <!-- Bouncing Ball -->
+            <section class="card">
+                <h2>Bouncing Ball</h2>
+                <div class="bounce-container">
+                    <div id="bouncing-ball" class="bouncing-ball"></div>
+                </div>
+                <button id="toggle-ball" class="btn btn-primary" style="margin-top: 15px;">Start/Stop</button>
+            </section>
+
+            <!-- Rotating Elements -->
+            <section class="card">
+                <h2>Rotating Elements</h2>
+                <div class="rotation-container">
+                    <div class="rotating-box box-1"></div>
+                    <div class="rotating-box box-2"></div>
+                    <div class="rotating-box box-3"></div>
+                </div>
+            </section>
+
+            <!-- Sliding Elements -->
+            <section class="card">
+                <h2>Sliding Elements</h2>
+                <div class="slide-container">
+                    <div class="sliding-element slide-1"></div>
+                    <div class="sliding-element slide-2"></div>
+                    <div class="sliding-element slide-3"></div>
+                </div>
+            </section>
+
+            <!-- Pulsing Elements -->
+            <section class="card">
+                <h2>Pulsing Elements</h2>
+                <div class="pulse-container">
+                    <div class="pulsing-circle circle-1"></div>
+                    <div class="pulsing-circle circle-2"></div>
+                    <div class="pulsing-circle circle-3"></div>
+                </div>
+            </section>
+
+            <!-- Color Changing -->
+            <section class="card">
+                <h2>Color Changing</h2>
+                <div class="color-change-container">
+                    <div id="color-changer" class="color-changer"></div>
+                </div>
+                <button id="start-color-change" class="btn btn-primary" style="margin-top: 15px;">Start Color Change</button>
+            </section>
+        </div>
+    </div>
+
+    <script src="animations.js"></script>
+    <script src="nav.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>
+

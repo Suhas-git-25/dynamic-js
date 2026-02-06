@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Clock - Dynamic JS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Dynamic JS</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="counter.html" class="nav-link">Counter</a></li>
+                <li><a href="todo.html" class="nav-link">Todo List</a></li>
+                <li><a href="animations.html" class="nav-link">Animations</a></li>
+                <li><a href="clock.html" class="nav-link active">Clock</a></li>
+                <li><a href="games.html" class="nav-link">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 class="animated-title">Live Clock</h1>
+            <p class="subtitle">Analog & Digital Time Display</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Analog Clock -->
+            <section class="card">
+                <h2>Analog Clock</h2>
+                <div class="clock-display">
+                    <div class="clock-face">
+                        <div class="clock-hand hour-hand"></div>
+                        <div class="clock-hand minute-hand"></div>
+                        <div class="clock-hand second-hand"></div>
+                        <div class="clock-center"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Digital Clock -->
+            <section class="card">
+                <h2>Digital Clock</h2>
+                <div class="clock-display">
+                    <div id="time" class="digital-time">00:00:00</div>
+                    <div id="date" class="digital-date"></div>
+                    <div id="timezone" class="timezone-display"></div>
+                </div>
+            </section>
+
+            <!-- Stopwatch -->
+            <section class="card">
+                <h2>Stopwatch</h2>
+                <div class="stopwatch-display">
+                    <div id="stopwatch-time">00:00:00</div>
+                </div>
+                <div class="button-group">
+                    <button id="stopwatch-start" class="btn btn-success">Start</button>
+                    <button id="stopwatch-stop" class="btn btn-danger">Stop</button>
+                    <button id="stopwatch-reset" class="btn btn-secondary">Reset</button>
+                </div>
+            </section>
+
+            <!-- Timer -->
+            <section class="card">
+                <h2>Timer</h2>
+                <div class="timer-inputs">
+                    <input type="number" id="timer-minutes" placeholder="Min" class="input-field" min="0" max="59">
+                    <span>:</span>
+                    <input type="number" id="timer-seconds" placeholder="Sec" class="input-field" min="0" max="59">
+                </div>
+                <div class="timer-display">
+                    <div id="timer-time">00:00</div>
+                </div>
+                <div class="button-group">
+                    <button id="timer-start" class="btn btn-success">Start</button>
+                    <button id="timer-pause" class="btn btn-danger">Pause</button>
+                    <button id="timer-reset" class="btn btn-secondary">Reset</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="clock.js"></script>
+    <script src="nav.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>
+

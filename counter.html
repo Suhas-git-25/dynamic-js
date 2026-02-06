@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Counter - Dynamic JS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Dynamic JS</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="counter.html" class="nav-link active">Counter</a></li>
+                <li><a href="todo.html" class="nav-link">Todo List</a></li>
+                <li><a href="animations.html" class="nav-link">Animations</a></li>
+                <li><a href="clock.html" class="nav-link">Clock</a></li>
+                <li><a href="games.html" class="nav-link">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 class="animated-title">Interactive Counter</h1>
+            <p class="subtitle">Advanced Counter with Dynamic Animations</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Main Counter -->
+            <section class="card">
+                <h2>Main Counter</h2>
+                <div class="counter-display">
+                    <div class="rotating-ring"></div>
+                    <div class="rotating-ring-inner"></div>
+                    <span id="counter-value">0</span>
+                </div>
+                <div class="button-group">
+                    <button id="decrement-btn" class="btn btn-danger">-</button>
+                    <button id="reset-btn" class="btn btn-secondary">Reset</button>
+                    <button id="increment-btn" class="btn btn-success">+</button>
+                </div>
+            </section>
+
+            <!-- Quick Increment Buttons -->
+            <section class="card">
+                <h2>Quick Increment</h2>
+                <div class="button-group">
+                    <button id="increment-5" class="btn btn-primary">+5</button>
+                    <button id="increment-10" class="btn btn-primary">+10</button>
+                    <button id="increment-25" class="btn btn-primary">+25</button>
+                    <button id="increment-100" class="btn btn-primary">+100</button>
+                </div>
+                <div class="button-group" style="margin-top: 10px;">
+                    <button id="decrement-5" class="btn btn-danger">-5</button>
+                    <button id="decrement-10" class="btn btn-danger">-10</button>
+                    <button id="decrement-25" class="btn btn-danger">-25</button>
+                    <button id="decrement-100" class="btn btn-danger">-100</button>
+                </div>
+            </section>
+
+            <!-- Counter History -->
+            <section class="card">
+                <h2>Counter History</h2>
+                <div id="counter-history" class="history-container">
+                    <p style="color: var(--secondary-color); text-align: center;">No history yet</p>
+                </div>
+                <button id="clear-history" class="btn btn-secondary" style="margin-top: 15px; width: 100%;">Clear History</button>
+            </section>
+
+            <!-- Counter Statistics -->
+            <section class="card">
+                <h2>Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-label">Current Value</div>
+                        <div class="stat-value" id="stat-current">0</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Total Increments</div>
+                        <div class="stat-value" id="stat-increments">0</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Total Decrements</div>
+                        <div class="stat-value" id="stat-decrements">0</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Max Value</div>
+                        <div class="stat-value" id="stat-max">0</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Auto Counter -->
+            <section class="card">
+                <h2>Auto Counter</h2>
+                <div class="auto-counter-controls">
+                    <label>
+                        <input type="number" id="auto-interval" value="1000" min="100" step="100" class="input-field" style="width: 100px;">
+                        ms interval
+                    </label>
+                    <div class="button-group" style="margin-top: 15px;">
+                        <button id="auto-start" class="btn btn-success">Start Auto</button>
+                        <button id="auto-stop" class="btn btn-danger">Stop</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="counter.js"></script>
+    <script src="nav.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>
+

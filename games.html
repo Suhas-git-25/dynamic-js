@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Games - Dynamic JS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Dynamic JS</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="counter.html" class="nav-link">Counter</a></li>
+                <li><a href="todo.html" class="nav-link">Todo List</a></li>
+                <li><a href="animations.html" class="nav-link">Animations</a></li>
+                <li><a href="clock.html" class="nav-link">Clock</a></li>
+                <li><a href="games.html" class="nav-link active">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 class="animated-title">Interactive Games</h1>
+            <p class="subtitle">Play Fun JavaScript Games</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Memory Game -->
+            <section class="card">
+                <h2>Memory Game</h2>
+                <div class="game-info">
+                    <p>Score: <span id="memory-score">0</span></p>
+                    <button id="memory-reset" class="btn btn-secondary">New Game</button>
+                </div>
+                <div id="memory-board" class="memory-board"></div>
+            </section>
+
+            <!-- Number Guessing Game -->
+            <section class="card">
+                <h2>Guess the Number</h2>
+                <p>Guess a number between 1 and 100</p>
+                <input type="number" id="guess-input" class="input-field" min="1" max="100" placeholder="Enter guess">
+                <button id="guess-btn" class="btn btn-primary" style="margin-top: 10px;">Guess</button>
+                <div id="guess-feedback" class="game-feedback"></div>
+                <div id="guess-attempts" class="attempts-display">Attempts: 0</div>
+                <button id="guess-reset" class="btn btn-secondary" style="margin-top: 10px;">New Game</button>
+            </section>
+
+            <!-- Reaction Time Game -->
+            <section class="card">
+                <h2>Reaction Time Test</h2>
+                <div id="reaction-area" class="reaction-area">
+                    <p>Click when the area turns green!</p>
+                </div>
+                <div id="reaction-result" class="reaction-result"></div>
+                <button id="reaction-start" class="btn btn-success" style="margin-top: 15px;">Start Test</button>
+            </section>
+
+            <!-- Snake Game -->
+            <section class="card" style="grid-column: 1 / -1;">
+                <h2>Snake Game</h2>
+                <div class="snake-info">
+                    <p>Score: <span id="snake-score">0</span> | High Score: <span id="snake-high-score">0</span></p>
+                    <button id="snake-start" class="btn btn-success">Start Game</button>
+                    <button id="snake-pause" class="btn btn-secondary">Pause</button>
+                </div>
+                <canvas id="snake-canvas" width="400" height="400"></canvas>
+                <p style="text-align: center; margin-top: 10px; color: var(--secondary-color);">
+                    Use Arrow Keys to Control
+                </p>
+            </section>
+        </div>
+    </div>
+
+    <script src="games.js"></script>
+    <script src="nav.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>
+

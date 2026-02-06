@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List Manager - Dynamic JS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Dynamic JS</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="counter.html" class="nav-link">Counter</a></li>
+                <li><a href="todo.html" class="nav-link active">Todo List</a></li>
+                <li><a href="animations.html" class="nav-link">Animations</a></li>
+                <li><a href="clock.html" class="nav-link">Clock</a></li>
+                <li><a href="games.html" class="nav-link">Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 class="animated-title">Todo List Manager</h1>
+            <p class="subtitle">Organize Your Tasks Efficiently</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Add Todo Form -->
+            <section class="card">
+                <h2>Add New Task</h2>
+                <div class="todo-input-group">
+                    <input type="text" id="todo-input" placeholder="Enter task..." class="input-field">
+                    <select id="todo-priority" class="input-field" style="width: 120px;">
+                        <option value="low">Low</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                    <button id="add-todo-btn" class="btn btn-primary">Add</button>
+                </div>
+            </section>
+
+            <!-- Filter and Search -->
+            <section class="card">
+                <h2>Filter Tasks</h2>
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+                <input type="text" id="search-input" placeholder="Search tasks..." class="input-field" style="margin-top: 15px;">
+            </section>
+
+            <!-- Todo List -->
+            <section class="card" style="grid-column: 1 / -1;">
+                <h2>Your Tasks</h2>
+                <div id="todo-list" class="todo-list-container"></div>
+                <div class="todo-stats">
+                    <span id="todo-count">0 tasks</span>
+                    <span id="completed-count">0 completed</span>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="todo.js"></script>
+    <script src="nav.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>
+
